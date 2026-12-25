@@ -3,42 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="./style.css">
+    <title>Amadou Kamara | Personal Website</title>
+    <link rel="stylesheet" href="personal.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to my personal portfolio</h1>
+
+    <header class="navbar" id="home">
+        <h2 class="logo">Amadou <span>Kamara</span></h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </header>
 
-    <nav>
-        <ul>
-            <li><a class="active"index.html">Home</a></li>
-            <li><a href="about.html">About Me</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
     <main>
-        
-        <img src="images/me.jpeg" alt="my profile picture" width="250">
-        
-        <p>My name is Amadou Kamara, and welcome to my personal portfolio website. This website is a place where I can introduce
-            myself, talk about my interests and share some of the things I have been learning. I created this portfolio as part
-            of my web development studies, and it also gives me a chance to practice the HTML skills I have learned in class.
-        </p>
-        
-        <h2>My Interests</h2>
-        
-        <p>I am interested in computers, technology and the different ways technology can be used to solve problems. I enjoy
-            learning about new things and trying to understand how they work. I am particularly interested in programming and
-            cybersecurity because I would like to develop useful technical skills that can help me in my future studies and
-            career.</p>
+        <section class="intro">
+            <img src="images/me.jpeg" alt="Amadou's profile picture">
+
+            <h1>Amadou <span>Kamara</span></h1>
+
+            <h3>Banjul, The Gambia</h3>
+
+            <p>
+                I'm Amadou. I enjoy learning new things, exploring technology
+                and discovering new ideas.
+            </p>
+
+            <div class="social-links">
+                <a href="#" target="_blank">TikTok</a>
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Twitter</a>
+                <a href="#" target="_blank">Facebook</a>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>About <span>Me</span></h2>
+
+            <p>
+                I'm from The Gambia and I enjoy learning, reading and exploring
+                technology. I'm taking things one step at a time, building my
+                knowledge and trying new things along the way.
+            </p>
+        </section>
+
+        <section class="interests">
+            <h2>My <span>Interests</span></h2>
+
+            <div class="interest-list">
+                <div class="interest-card">
+                    <h3>Programming</h3>
+                    <p>Learning to create things with code.</p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Cybersecurity</h3>
+                    <p>Exploring how to keep technology safe.</p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Reading</h3>
+                    <p>Discovering ideas through reading.</p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Learning</h3>
+                    <p>Always curious about something new.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
-        @2026
+        <p>DREAM <span>•</span> LEARN <span>•</span> GROW</p>
+        <p>© 2026 Amadou Kamara</p>
     </footer>
+
 </body>
 </html>
