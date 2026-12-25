@@ -1,0 +1,174 @@
+body {
+    background-color: #090b0a;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #151719;
+    border: 1px solid #292d30;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.logo {
+    margin: 0;
+}
+
+span {
+    color: #10c987;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #10c987;
+}
+
+/* Main introduction */
+.intro {
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.intro img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100px;
+    border: 3px solid #10c987;
+}
+
+.intro h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.intro h3 {
+    color: #10c987;
+    margin-top: 0;
+}
+
+.intro p {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 15px auto 25px;
+}
+
+/* Social links */
+.social-links a {
+    display: inline-block;
+    color: white;
+    background-color: #191c1f;
+    border: 1px solid #303438;
+    border-radius: 30px;
+    padding: 12px 22px;
+    margin: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #10c987;
+    color: #090b0a;
+}
+
+/* About section */
+.about {
+    background-color: #151719;
+    border: 1px solid #292d30;
+    border-radius: 20px;
+    padding: 25px 35px;
+    margin-bottom: 35px;
+}
+
+.about h2,
+.interests h2 {
+    font-size: 28px;
+}
+
+.about p {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Interests section */
+.interests {
+    margin-bottom: 35px;
+}
+
+.interest-list {
+    display: flex;
+    gap: 15px;
+}
+
+.interest-card {
+    background-color: #151719;
+    border: 1px solid #292d30;
+    border-radius: 18px;
+    text-align: center;
+    padding: 20px 12px;
+    flex: 1;
+}
+
+.interest-card h3 {
+    color: #10c987;
+}
+
+.interest-card p {
+    color: #dddddd;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #303438;
+    text-align: center;
+    padding: 20px;
+    color: #dddddd;
+}
+
+footer span {
+    margin: 0 8px;
+}
+
+/* Phone screens */
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .intro h1 {
+        font-size: 36px;
+    }
+
+    .interest-list {
+        flex-direction: column;
+    }
+
+    .about {
+        padding: 20px;
+    }
+}
