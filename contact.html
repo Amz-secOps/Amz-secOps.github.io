@@ -3,51 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contact</title>
-    <link rel="stylesheet" href="./style.css">
+    <meta name="description" content="Ways to connect and get in touch.">
+    <title>Contact | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>contact</h1>
+    <header class="site-header">
+        <a class="site-logo" href="index.html">My <span>Space</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
     </header>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Me</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a class="active"contact.html">Contact</a></li>
-        </ul>
-
-    </nav>
-   
 
     <main>
-        
-        <p>If you would like to know more about me kindly fill the blank spaces below.</p>
-        
-        <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name">
-        
-            <br><br>
-        
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-        
-            <br><br>
-        
-            <label for="message">Message:</label>
-            <input type="text" id="message" name="message">
-        
-            <br><br>
-        
-            <button type="submit">Send Message</button>
-        </form>
+        <section class="page-intro">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>Get in <span>touch</span></h1>
+            <p>Have a question or want to connect? You can find me through the link below.</p>
+        </section>
+
+        <section class="contact-panel">
+            <div>
+                <p class="eyebrow">ONLINE</p>
+                <h2>Find me on GitHub</h2>
+                <p>You can visit my GitHub profile to see what I am learning and working on.</p>
+                <a class="button button-primary" href="https://github.com/Amz-secOps" target="_blank" rel="noopener noreferrer">Visit GitHub profile</a>
+            </div>
+            <div class="contact-note">
+                <h3>A quick note</h3>
+                <p>This page currently shares my public contact link. A message form can be added later when it is connected to a service that can actually deliver messages.</p>
+            </div>
+        </section>
     </main>
 
-    <footer>
-          @2026
+    <footer class="site-footer">
+        <p>LEARN <span>•</span> EXPLORE <span>•</span> GROW</p>
+        <p>&copy; 2026 Personal Website</p>
     </footer>
 </body>
-
 </html>
