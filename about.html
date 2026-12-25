@@ -3,89 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About</title>
-    <link rel="stylesheet" href="./style.css">
-    
+    <meta name="description" content="Learn more about my background, education and interests.">
+    <title>About | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1> My About</h1>
+    <header class="site-header">
+        <a class="site-logo" href="index.html">My <span>Space</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a class="active" href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </header>
 
-    <nav>
-        <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a class="active"about.html">About Me</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-    
-<br><br>
     <main>
-        <a href="#story">My Story</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        
-        <h2 id="story">My Story</h2>
-        
-        <p>I am a person who enjoys learning and improving myself. My interest in technology has grown as I have spent more time
-            learning about computers and discovering what can be done with them. I believe that learning technology is important
-            because computers and the internet are now used in many parts of everyday life.</p>
-        
-        <p>Recently, I have started learning more about web development and HTML. At first, some of the elements and structure
-            were confusing to me, but practising has helped me understand them better. I am learning how headings, paragraphs,
-            links, images and other elements work together to create a complete website.</p>
-        
-        <h2 id="education">My Education</h2>
-        
-        <p>My education has helped me develop knowledge and skills that I can use in different areas of my life. School has
-            taught me the importance of being responsible, completing tasks and continuing to learn even when something seems
-            difficult at first. I also believe that learning outside the classroom is important because it allows me to explore more things about tech and how computers work.</p>
-            <table>
-                <tr>
-                    <th>School</th>
-                    <th>Course</th>
-                    <th>Year</th>
-                </tr>
-                <tr>
-                    <td>St. Peters</td>
-                    <td>Arts</td>
-                    <td>2023 - 2026</td>
-                </tr>
-                <tr>
-                    <td>Jassehcodecamp</td>
-                    <td>ITP100</td>
-                    <td>2026</td>
-                </tr>
-            </table>
+        <section class="page-intro">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h1>A little <span>about me</span></h1>
+            <p>My background, what I am learning and the interests that keep me curious.</p>
+        </section>
 
+        <section class="content-panel">
+            <h2>My story</h2>
+            <p>I am a person who enjoys learning and improving myself. My interest in technology has grown as I have spent more time learning about computers and discovering what can be done with them. I believe technology is important because computers and the internet are part of many areas of everyday life.</p>
+            <p>I have started learning web development and practising how websites are built. At first, some of the elements and structure were confusing, but practising has helped me understand how headings, paragraphs, links, images and other elements work together.</p>
+        </section>
 
-        
-        <h2 id="skills">My Skills</h2>
-        
-        <p>I am currently developing my skills in HTML and basic web development. I am learning how to structure webpages
-            correctly, create links between different pages and organize information in a clear way. I am also interested in
-            learning programming and cybersecurity, and I hope to continue improving these skills through regular practice and
-            personal projects.</p>
+        <section class="content-panel">
+            <h2>Education</h2>
+            <p>My education has helped me develop knowledge and useful habits, including responsibility, patience and the importance of continuing to learn when something is difficult.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Institution</th><th>Programme / Area</th><th>Year</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>St. Peters</td><td>Arts</td><td>2023–2026</td></tr>
+                        <tr><td>Jassehcodecamp</td><td>ITP100</td><td>2026</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-            
-            <ul>
-                <li>HTML</li>
-                <li>Computing Basics</li>
-                <li>CSS</li>
+        <section class="content-panel">
+            <h2>Skills I am developing</h2>
+            <p>I am currently building my foundation in web development and computing. I learn by practising, testing what I write and correcting mistakes.</p>
+            <div class="tag-list">
+                <span>HTML</span><span>CSS</span><span>Computing basics</span><span>Programming fundamentals</span><span>Cybersecurity fundamentals</span>
+            </div>
+        </section>
+
+        <section class="content-panel">
+            <h2>What I want to learn next</h2>
+            <ul class="simple-list">
+                <li>Improve my HTML and CSS skills.</li>
+                <li>Continue learning programming.</li>
+                <li>Build more practical projects.</li>
+                <li>Keep exploring technology and cybersecurity.</li>
             </ul>
-
-            <ol>
-                <li>Improve my HTML skills</li>
-                <li>Learn programming</li>
-                <li>Build more projects</li>
-            </ol>
+        </section>
     </main>
 
-    <footer>
-         @2026
+    <footer class="site-footer">
+        <p>LEARN <span>•</span> EXPLORE <span>•</span> GROW</p>
+        <p>&copy; 2026 Personal Website</p>
     </footer>
 </body>
-
 </html>
